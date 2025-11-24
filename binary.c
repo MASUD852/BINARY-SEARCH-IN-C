@@ -23,9 +23,8 @@ void binary_search(int *array, int size, int number)
     while (low <= high)
     {
         int mid = (low + high) / 2;
-        printf("%d\n",array[mid]);
         if (array[mid] == number)
-        {
+        { 
             display(array,mid);
             return;
         }
